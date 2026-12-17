@@ -2,6 +2,7 @@
 """Class HBNBComand a program called console.py
 """
 
+import utils.http_session
 import utils.transport
 import utils.session
 import cmd
